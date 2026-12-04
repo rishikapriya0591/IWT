@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Product and Service Cards</title>
+
+<style>
+
+    /* Element Selector */
+    body {
+        background-color: rgb(230, 240, 250);
+        font-family: Arial, sans-serif;
+        margin: 20px;
+    }
+
+    /* Main Heading */
+    #main-heading {
+        color: darkblue;
+        text-align: center;
+        font-size: 32px;
+    }
+
+    /* Main Container */
+    .container {
+        background-color: white;
+        padding: 20px;
+        border: 2px solid lightblue;
+        width: 90%;
+        margin: auto;
+    }
+
+    /* Card Layout */
+    .card-container {
+        text-align: center;
+    }
+
+    /* Product Card */
+    .card {
+        display: inline-block;
+        background-color: rgb(240, 248, 255);
+        width: 250px;
+        height: 320px;
+        margin: 15px;
+        padding: 20px;
+        border: 2px solid steelblue;
+
+        /* Box Sizing Property */
+        box-sizing: border-box;
+
+        vertical-align: top;
+    }
+
+    /* Card Heading */
+    .card h2 {
+        color: darkblue;
+        text-align: center;
+    }
+
+    /* Card Description */
+    .card p {
+        color: rgb(70, 70, 70);
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    /* Price */
+    .price {
+        color: darkgreen;
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    /* Button Styling */
+    .btn {
+        background-color: steelblue;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        margin-top: 10px;
+    }
+
+    /* Service Card */
+    .service {
+        background-color: rgb(255, 245, 235);
+        border: 2px solid orange;
+    }
+
+    /* Footer */
+    #footer {
+        background-color: darkblue;
+        color: white;
+        text-align: center;
+        padding: 12px;
+        margin-top: 20px;
+    }
+
+</style>
+</head>
+<body>
+<div class="container">
+
+    <h1 id="main-heading">Our Products and Services</h1>
+
+    <p style="text-align: center;">
+        Explore our products and services at affordable prices.
+    </p>
+
+    <hr>
+
+    <div class="card-container">
+
+        <!-- First Product Card -->
+        <div class="card">
+
+            <h2>Smart Watch</h2>
+
+            <p>
+                A stylish smart watch with fitness tracking,
+                heart rate monitoring and multiple features.
+            </p>
+
+            <p class="price">Rs. 2,999</p>
+
+            <button class="btn">Buy Now</button>
+
+        </div>
+
+        <!-- Second Product Card -->
+        <div class="card">
+
+            <h2>Headphones</h2>
+
+            <p>
+                High-quality wireless headphones with
+                clear sound and comfortable design.
+            </p>
+
+            <p class="price">Rs. 1,499</p>
+
+            <button class="btn">Buy Now</button>
+
+        </div>
+
+        <!-- Third Service Card -->
+        <div class="card service">
+
+            <h2>Web Design</h2>
+
+            <p>
+                We provide website designing services
+                with attractive layouts and user-friendly
+                interfaces.
+            </p>
+
+            <p class="price">Rs. 4,999</p>
+
+            <button class="btn">Explore</button>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <footer>
+
+        <p id="footer">
+            Thank You for Visiting Our Website!
+        </p>
+
+    </footer>
+
+</div>
+</body>
+</html>

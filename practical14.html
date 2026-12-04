@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Food Menu</title>
+
+   <style>
+      body {
+         background-color: rgb(250, 230, 220);
+         font-family: Arial, sans-serif;
+         margin: 20px;
+      }
+
+      h1 {
+         color: rgb(120, 45, 25);
+         text-align: center;
+         font-size: 32px;
+      }
+
+      .menu {
+         display: flex;
+         flex-direction: row;
+         flex-wrap: wrap;
+         justify-content: center;
+         align-items: stretch;
+         gap: 20px;
+         padding: 20px;
+      }
+
+      .food-card {
+         background-color: white;
+         width: 250px;
+         padding: 15px;
+         border: 2px solid rgb(200, 130, 100);
+         text-align: center;
+         box-sizing: border-box;
+         flex: 1 1 220px;
+      }
+
+      h2 {
+         color: rgb(150, 65, 35);
+         font-size: 22px;
+      }
+
+      p {
+         color: #333333;
+         font-size: 16px;
+         line-height: 1.5;
+      }
+
+      .price {
+         color: green;
+         font-size: 20px;
+         font-weight: bold;
+      }
+
+      button {
+         background-color: rgb(170, 75, 40);
+         color: white;
+         padding: 10px 15px;
+         border: none;
+      }
+
+      #footer {
+         background-color: rgb(220, 170, 145);
+         text-align: center;
+         padding: 10px;
+         margin-top: 20px;
+      }
+
+      @media (max-width: 600px) {
+         .menu {
+            flex-direction: column;
+            align-items: center;
+         }
+
+         .food-card {
+            width: 100%;
+            max-width: 350px;
+         }
+      }
+
+   </style>
+</head>
+
+<body>
+
+   <h1>Our Food Menu</h1>
+
+   <p style="text-align: center;">
+      Explore our delicious food items and enjoy your meal!
+   </p>
+
+   <div class="menu">
+
+      <div class="food-card">
+         <h2>Pizza</h2>
+
+         <p>
+            A delicious cheese pizza
+            topped with fresh vegetables
+            and tasty sauces.
+         </p>
+
+         <p class="price">Rs. 300</p>
+
+         <button>Order Now</button>
+      </div>
+
+      <div class="food-card">
+         <h2>Burger</h2>
+
+         <p>
+            A fresh and tasty burger
+            filled with vegetables,
+            cheese and special sauce.
+         </p>
+
+         <p class="price">Rs. 200</p>
+
+         <button>Order Now</button>
+      </div>
+
+      <div class="food-card">
+         <h2>Pasta</h2>
+
+         <p>
+            Creamy pasta prepared
+            with fresh ingredients
+            and delicious spices.
+         </p>
+
+         <p class="price">Rs. 200</p>
+
+         <button>Order Now</button>
+      </div>
+
+      <div class="food-card">
+         <h2>Sandwich</h2>
+
+         <p>
+            A healthy and crispy
+            sandwich filled with
+            fresh vegetables and cheese.
+         </p>
+
+         <p class="price">Rs. 150</p>
+
+         <button>Order Now</button>
+      </div>
+
+   </div>
+
+   <footer id="footer">
+      <p>Thank You for Visiting Our Food Menu!</p>
+   </footer>
+
+</body>
+</html>
+

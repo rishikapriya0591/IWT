@@ -1,0 +1,275 @@
+<!DOCTYPE html> <html lang="en">
+<head>
+<title>College Event Website</title>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        background-color: #f3e8ef;
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+
+    header {
+        background-color: #c58ba5;
+        color: #3f2035;
+        text-align: center;
+        padding: 25px;
+    }
+
+    header p {
+        color: #4e2c43;
+    }
+
+    nav {
+        background-color: #70445f;
+        padding: 15px;
+        text-align: center;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 15px;
+        font-size: 16px;
+    }
+
+    nav a:hover {
+        color: #f5c5d8;
+    }
+
+    .container {
+        width: 90%;
+        margin: auto;
+        padding: 20px;
+    }
+
+    h2 {
+        color: #75445f;
+        text-align: center;
+    }
+
+    .event {
+        background-color: #fff9fc;
+        padding: 20px;
+        margin: 20px 0;
+        border: 1px solid #c58ba5;
+        border-radius: 10px;
+    }
+
+    .event img {
+        width: 100%;
+        max-width: 500px;
+        height: 250px;
+        object-fit: cover;
+        display: block;
+        margin: auto;
+        border-radius: 8px;
+    }
+
+    .event p {
+        color: #59404f;
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    button {
+        background-color: #a65d7c;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #70445f;
+    }
+
+    footer {
+        background-color: #70445f;
+        color: white;
+        text-align: center;
+        padding: 15px;
+    }
+
+    footer p {
+        color: white;
+    }
+
+    /* Tablet View */
+
+    @media screen and (max-width: 768px) {
+
+        .container {
+            width: 95%;
+        }
+
+        .event img {
+            height: 220px;
+        }
+
+    }
+
+    /* Mobile View */
+
+    @media screen and (max-width: 480px) {
+
+        nav a {
+            display: block;
+            margin: 10px;
+        }
+
+        .event {
+            padding: 12px;
+        }
+
+        .event img {
+            height: 180px;
+        }
+
+        h1 {
+            font-size: 24px;
+        }
+
+    }
+
+</style>
+</head>
+<body>
+<header>
+
+    <h1>ABC College Events</h1>
+
+    <p>Explore Events, Activities and Celebrations</p>
+
+</header>
+
+<nav>
+
+    <a href="#home">Home</a>
+    <a href="#events">Events</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+
+</nav>
+
+<div class="container">
+
+    <section id="home">
+
+        <h2>Welcome to Our College</h2>
+
+        <p>
+            Our college organizes different events
+            and activities to encourage creativity,
+            teamwork and student participation.
+        </p>
+
+    </section>
+
+    <section id="events">
+
+        <h2>Upcoming Events</h2>
+
+        <div class="event">
+
+            <h2>Annual Cultural Fest</h2>
+
+            <img
+                src="https://placehold.co/800x400/c58ba5/ffffff?text=Cultural+Fest"
+                alt="College cultural fest"
+                loading="lazy">
+
+            <p>
+                Join us for music, dance, competitions
+                and exciting cultural performances.
+            </p>
+
+            <p><b>Date:</b> 15 January 2027</p>
+
+            <button type="button">Know More</button>
+
+        </div>
+
+        <div class="event">
+
+            <h2>Technical Fest</h2>
+
+            <img
+                src="https://placehold.co/800x400/70445f/ffffff?text=Technical+Fest"
+                alt="College technical fest"
+                loading="lazy">
+
+            <p>
+                Participate in coding competitions,
+                technical exhibitions and workshops.
+            </p>
+
+            <p><b>Date:</b> 20 February 2027</p>
+
+            <button type="button">Know More</button>
+
+        </div>
+
+        <div class="event">
+
+            <h2>Sports Day</h2>
+
+            <img
+                src="https://placehold.co/800x400/a65d7c/ffffff?text=Sports+Day"
+                alt="College sports day"
+                loading="lazy">
+
+            <p>
+                Enjoy different indoor and outdoor
+                sports competitions with fellow students.
+            </p>
+
+            <p><b>Date:</b> 10 March 2027</p>
+
+            <button type="button">Know More</button>
+
+        </div>
+
+    </section>
+
+    <section id="gallery">
+
+        <h2>Event Gallery</h2>
+
+        <p>
+            Visit our event gallery to explore
+            memorable moments from college activities.
+        </p>
+
+    </section>
+
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Email: events@abccollege.com</p>
+
+        <p>Phone: 9876543210</p>
+
+    </section>
+
+</div>
+
+<footer>
+
+    <p>ABC College | All Rights Reserved</p>
+
+</footer>
+</body>
+ </html>

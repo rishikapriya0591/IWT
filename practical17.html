@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Animation and Transform Effects</title>
+
+    <style>
+
+        body {
+            background-color: #f3e5f5;
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        h1 {
+            color: teal;
+            text-align: center;
+        }
+
+        .container {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .card {
+            display: inline-block;
+            background-color: dark blue;
+            width: 250px;
+            height: 320px;
+            margin: 20px;
+            padding: 15px;
+            border: 2px solid teal;
+            box-sizing: border-box;
+            transition: transform 0.5s, box-shadow 0.5s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 5px 5px 15px gray;
+        }
+
+        .card img {
+            width: 180px;
+            height: 130px;
+            transition: transform 0.5s;
+        }
+
+        .card img:hover {
+            transform: rotate(5deg) scale(1.1);
+        }
+
+        h2 {
+            color: light yellow;
+        }
+
+        p {
+            color: #333333;
+            font-size: 15px;
+        }
+
+        button {
+            background-color: teal;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.5s, transform 0.5s;
+        }
+
+        button:hover {
+            background-color: darkblue;
+            transform: translateY(-5px);
+        }
+
+        .heading {
+            animation: moveHeading 2s infinite alternate;
+        }
+
+        @keyframes moveHeading {
+            from {
+                transform: translateX(-20px);
+            }
+
+            to {
+                transform: translateX(20px);
+            }
+        }
+
+        .offer {
+            background-color: pink;
+            padding: 15px;
+            margin: 20px;
+            animation: changeColor 3s infinite alternate;
+        }
+
+        @keyframes changeColor {
+            from {
+                background-color: pink;
+            }
+
+            to {
+                background-color: lightblue;
+            }
+        }
+
+        footer {
+            background-color: teal;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1 class="heading">Welcome to Our Shopping Website</h1>
+
+    <div class="offer">
+        <h2>Special Offers Available!</h2>
+        <p>Explore our latest products and exciting offers.</p>
+    </div>
+
+    <div class="container">
+
+        <div class="card">
+
+            <img src="https://placehold.co/180x130?text=Smart+Watch"
+                 alt="Smart Watch">
+
+            <h2>Smart Watch</h2>
+
+            <p>Modern smart watch with useful features.</p>
+
+            <p><b>Price: Rs. 2,499</b></p>
+
+            <button>Buy Now</button>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://placehold.co/180x130?text=Headphones"
+                 alt="Headphones">
+
+            <h2>Headphones</h2>
+
+            <p>Wireless headphones with clear sound.</p>
+
+            <p><b>Price: Rs. 1,499</b></p>
+
+            <button>Buy Now</button>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://placehold.co/180x130?text=Camera"
+                 alt="Camera">
+
+            <h2>Digital Camera</h2>
+
+            <p>Capture your favourite moments.</p>
+
+            <p><b>Price: Rs. 5,999</b></p>
+
+            <button>Buy Now</button>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Thank You for Visiting Our Website!</p>
+    </footer>
+
+</body>
+</html>
+

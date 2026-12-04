@@ -1,0 +1,195 @@
+<!DOCTYPE html> <html> <head> <title>Responsive News Portal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f2f2f2;
+    }
+
+    header {
+        background-color: darkblue;
+        color: white;
+        text-align: center;
+        padding: 2vh;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    nav {
+        background-color: black;
+        padding: 1rem;
+        text-align: center;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 1rem;
+        font-size: 1rem;
+    }
+
+    .container {
+        width: 90%;
+        margin: auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 1rem;
+    }
+
+    .news {
+        background-color: white;
+        width: 30%;
+        padding: 1rem;
+        margin-top: 2vh;
+        box-sizing: border-box;
+        border: 1px solid gray;
+    }
+
+    .news h2 {
+        color: darkblue;
+        font-size: 1.4rem;
+    }
+
+    .news p {
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+
+    footer {
+        background-color: darkblue;
+        color: white;
+        text-align: center;
+        padding: 2vh;
+        margin-top: 3vh;
+    }
+
+    /* Tablet View */
+
+    @media screen and (max-width: 768px) {
+
+        .news {
+            width: 47%;
+        }
+
+        header h1 {
+            font-size: 1.7rem;
+        }
+
+        nav a {
+            margin: 0.5rem;
+        }
+    }
+
+    /* Mobile View */
+
+    @media screen and (max-width: 480px) {
+
+        .container {
+            width: 95%;
+            flex-direction: column;
+        }
+
+        .news {
+            width: 100%;
+        }
+
+        header h1 {
+            font-size: 1.4rem;
+        }
+
+        nav {
+            display: flex;
+            flex-direction: column;
+            gap: 0.7rem;
+        }
+
+        nav a {
+            font-size: 0.9rem;
+        }
+    }
+
+</style>
+</head>
+<body>
+<header>
+    <h1>Daily News Portal</h1>
+    <p>Your Source of Latest News</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">National</a>
+    <a href="#">Sports</a>
+    <a href="#">Technology</a>
+    <a href="#">Entertainment</a>
+</nav>
+
+<div class="container">
+
+    <div class="news">
+        <h2>National News</h2>
+        <p>
+            Get the latest updates about national
+            events, government decisions and
+            important developments across the country.
+        </p>
+    </div>
+
+    <div class="news">
+        <h2>Sports News</h2>
+        <p>
+            Read the latest updates about cricket,
+            football, tournaments and achievements
+            of different sports teams.
+        </p>
+    </div>
+
+    <div class="news">
+        <h2>Technology News</h2>
+        <p>
+            Stay updated with the latest technology,
+            artificial intelligence, gadgets and
+            digital innovations.
+        </p>
+    </div>
+
+    <div class="news">
+        <h2>Education News</h2>
+        <p>
+            Find updates about examinations,
+            admissions, results and educational
+            opportunities.
+        </p>
+    </div>
+
+    <div class="news">
+        <h2>Entertainment News</h2>
+        <p>
+            Read about movies, television,
+            celebrities and the latest entertainment
+            updates.
+        </p>
+    </div>
+
+    <div class="news">
+        <h2>World News</h2>
+        <p>
+            Explore important international events
+            and updates from different parts
+            of the world.
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    <p>Daily News Portal | All Rights Reserved</p>
+</footer>
+</body> </html>

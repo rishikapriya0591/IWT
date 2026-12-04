@@ -1,0 +1,153 @@
+<!DOCTYPE html> <html> <head> <title>Webpage Using Pseudo Classes and Elements</title>
+<style>
+
+    body {
+        background-color: #fce4ec;
+        font-family: Arial, sans-serif;
+        margin: 20px;
+    }
+
+    h1 {
+        color: darkblue;
+        text-align: center;
+    }
+
+    .container {
+        background-color: white;
+        width: 80%;
+        margin: auto;
+        padding: 20px;
+        border: 2px solid pink;
+    }
+
+    h2 {
+        color: purple;
+    }
+
+    p {
+        color: #333333;
+        font-size: 17px;
+        line-height: 1.5;
+    }
+
+    /* Pseudo-class */
+
+    a {
+        color: blue;
+        text-decoration: none;
+    }
+
+    a:hover {
+        color: red;
+        text-decoration: underline;
+    }
+
+    button {
+        background-color: purple;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: darkblue;
+    }
+
+    li:first-child {
+        color: red;
+        font-weight: bold;
+    }
+
+    li:last-child {
+        color: green;
+    }
+
+    input:focus {
+        background-color: lightyellow;
+        border: 2px solid blue;
+    }
+
+    /* Pseudo-elements */
+
+    h1::before {
+        content: "★ ";
+        color: orange;
+    }
+
+    h1::after {
+        content: " ★";
+        color: orange;
+    }
+
+    h2::before {
+        content: "➤ ";
+        color: deeppink;
+    }
+
+    .container::after {
+        content: "Thank You for Visiting!";
+        display: block;
+        text-align: center;
+        color: purple;
+        font-weight: bold;
+        margin-top: 20px;
+    }
+
+    p::first-letter {
+        color: red;
+        font-size: 25px;
+        font-weight: bold;
+    }
+
+    p::selection {
+        background-color: pink;
+        color: black;
+    }
+
+</style>
+</head>
+<body>
+<div class="container">
+
+    <h1>Welcome to My Webpage</h1>
+
+    <h2>About Us</h2>
+
+    <p>
+        Welcome to our webpage. This page demonstrates
+        the use of CSS pseudo-classes and pseudo-elements.
+        These properties help make a webpage attractive
+        and interactive.
+    </p>
+
+    <h2>Our Services</h2>
+
+    <ul>
+        <li>Web Designing</li>
+        <li>Web Development</li>
+        <li>Graphic Designing</li>
+        <li>Digital Marketing</li>
+    </ul>
+
+    <h2>Useful Links</h2>
+
+    <p>
+        Visit our website:
+        <a href="https://www.google.com">Click Here</a>
+    </p>
+
+    <h2>Contact Us</h2>
+
+    <p>Enter Your Name:</p>
+
+    <input type="text" placeholder="Enter your name">
+
+    <br><br>
+
+    <button>Submit</button>
+
+</div>
+</body>
+ </html>
+
