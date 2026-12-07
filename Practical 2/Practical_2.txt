@@ -1,0 +1,22 @@
+Experiment No. 2
+ 
+Aim:
+Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+Objective:
+Build a pure HTML5 personal profile webpage (without CSS or JavaScript) to demonstrate basic document structure and text-level tags.
+
+Key Elements Used:
+1. Document Structure: <!DOCTYPE html>, <html>, <head> (<meta>, <title>), and <body> define the page layout and metadata.
+2. Headings (<h1> to <h3>): Establish hierarchy (e.g., <h1> for name, <h2> for sections like About Me and Contact).
+3. Paragraphs & Dividers (<p>, <hr>): Group text into readable blocks and separate sections visually.
+4. Text Formatting:
+   - Semantic: <strong> (bold/important), <em> (italic/emphasis), <mark> (highlight).
+   - Visual: <b> (bold), <i> (italic), <u> (underline).
+5. Comments (<!-- ... -->): Developer notes ignored by the browser.
+6. Hyperlinks (<a href="...">): Link to external websites (target="_blank"), email addresses (mailto:), and page anchors (#top).
+
+Conclusion- 
+Through this experiment, I learned how to create a basic personal profile webpage using HTML5. I understood the basic structure of an HTML5 document and the use of different heading and paragraph tags to organize content. I also learned how to apply text formatting elements such as bold, italic and underline, add comments in HTML code, and create hyperlinks to connect webpages. This experiment improved my understanding of basic HTML5 elements and helped me develop the skills required to create a simple and wellstructured personal webpage. 
+
+ 
