@@ -1,0 +1,19 @@
+Experiment No. 4 
+ 
+Aim:
+Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+Objective:
+Create a structured academic course information webpage in HTML5 that organizes syllabus modules, learning outcomes, weekly schedules, and external resources using different list types, tables, and internal/external hyperlinks.
+
+Key Elements Used:
+1. Navigation Links (<nav>, <a href="#...">): Internal anchor links that jump smoothly to specific sections on the same page (Overview, Syllabus, Schedule, Resources).
+2. Unordered Lists (<ul>, <li>): Bullet-point lists used for unordered items like course prerequisites and key learning outcomes.
+3. Ordered Lists (<ol>, <li>): Numbered lists used for sequential items like step-by-step lab modules or evaluation stages.
+4. Nested Lists: Placing an <ul> or <ol> inside an <li> element to represent sub-topics under main syllabus units.
+5. Tables (<table>, <thead>, <tbody>, <tr>, <th>, <td>): Displays structured tabular data such as the weekly class timetable, credit distribution, or assessment breakdown.
+6. Hyperlinks (<a href="..." target="_blank">): External links directing students to reference documentation, online compilers, or course portals.
+
+Conclusion- 
+Through this experiment, I learned how to develop a course information webpage using HTML. I understood the use of ordered and unordered lists, nested lists, tables, hyperlinks and navigation links to organize and display information effectively. I also learned how to create tables using <table>, <tr>, <th> and <td> elements and connect different sections of a webpage using hyperlinks. This experiment improved my understanding of HTML and helped me learn how to present course details, subjects and educational resources in a well-organized and user-friendly manner. 
+ 
