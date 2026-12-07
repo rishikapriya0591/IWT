@@ -1,0 +1,20 @@
+Experiment No. 23
+
+Aim:
+Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+Objective:
+Maintain and upgrade the live GitHub Pages college event website (`index.html` and `style.css`) by updating outdated event schedules/notices, auditing and repairing broken internal/external hyperlinks, re-validating HTML5 and CSS3 code against W3C standards, verifying WCAG accessibility features, testing responsiveness across mobile/tablet/desktop viewports, and pushing the updated commit to GitHub Pages.
+
+Website Maintenance Checklist & Actions Performed:
+1. Content Updates:
+   - Updated the event status badge from "Upcoming" to "Registration Open — Extended Deadline", revised event schedule timings/venues, and added a new "Maintenance Changelog" section with the latest update timestamp.
+2. Broken Link Audit & Repair:
+   - Identified broken internal anchor link `href="#registartion"` (misspelled ID) and corrected it to `href="#registration"`.
+   - Replaced dead/placeholder external URLs (`href="#"` and broken HTTP link) with valid HTTPS links (`https://validator.w3.org/` and `mailto:techfest@university.edu`) including `rel="noopener noreferrer"`.
+   - Verified relative asset paths (`href="style.css"`) use exact lowercase filenames so they do not 404 on GitHub Pages' case-sensitive Linux servers.
+3. HTML5 & CSS3 W3C Validation:
+   - Ensured valid `<!DOCTYPE html>`, `lang="en"`, proper tag nesting, unique `id` attributes, and clean CSS syntax with zero errors in W3C HTML and CSS validators.
+
+Conclusion-
+Thus, maintenance of the deployed website was performed by updating webpage content, checking and correcting links, and validating HTML and CSS. Accessibility features were checked, and responsive behaviour was tested across different screen sizes to ensure the website works properly
