@@ -1,0 +1,20 @@
+Experiment No. 22
+
+Aim:
+Deploy a tested and optimized static website on GitHub Pages. Create and configure the repository, upload the required website files.
+
+Objective:
+Host a validated, responsive, and performance-optimized static HTML5/CSS3 college event website publicly on the web using GitHub Pages, following proper repository structure, relative file paths, and deployment configuration steps.
+
+Key Deployment & Repository Configuration Steps:
+1. Prepare Project Directory & Entry File:
+   - Ensure the main landing page is named exactly `index.html` (all lowercase) in the root folder, as GitHub Pages serves `index.html` by default.
+   - Organize assets cleanly (`index.html`, `style.css`, and an `assets/` or `images/` folder) and verify all links/images use case-sensitive relative paths (e.g., `href="style.css"`, `src="assets/banner.webp"`).
+2. Create a Public GitHub Repository:
+   - Log in to GitHub, click "+ -> New repository", name it (e.g., `college-event-portal`), set visibility to Public, and initialize with a `README.md`.
+3. Upload Website Files (via Web UI or Git CLI):
+   - Web UI Method: Click "Add file -> Upload files", drag and drop `index.html`, `style.css`, and asset folders, enter a commit message, and click "Commit changes".
+   - Git CLI Method: Initialize Git locally (`git init`), stage files (`git add .`), commit (`git commit -m "Initial deployment"`), link the remote repository (`git remote add origin <repo-url>`), and push to the `main` branch (`git push -u origin main`).
+
+Conclusion-
+Thus, a static website was created using HTML and CSS, tested for proper functioning and optimized for better performance. A GitHub repository was created and configured using GitHub Pages. The required website files were uploaded, and the website was published online successfully.
