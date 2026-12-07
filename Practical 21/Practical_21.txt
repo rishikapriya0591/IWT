@@ -1,0 +1,20 @@
+Experiment No. 21
+
+Aim:
+A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+Objective:
+Audit a slow, unoptimized college event webpage across browsers and screen sizes, fix cross-browser CSS compatibility issues, and optimize heavy images, multiple CSS files, and video/media resources to significantly improve page load speed and Core Web Vitals (LCP, CLS, and total page weight).
+
+Cross-Browser Compatibility & Performance Bottlenecks Identified:
+1. Cross-Browser Compatibility Issues:
+   - Unprefixed CSS properties (`backdrop-filter`, `user-select`) failing in older Safari/WebKit browsers—fixed by adding `-webkit-` vendor prefixes alongside standard rules.
+   - Missing `<meta name="viewport">` and fixed pixel widths causing horizontal scrolling on mobile viewports—fixed with fluid containers and `clamp()`.
+   - Video format incompatibility (using only `.avi` or heavy unoptimized `.mp4`)—fixed by providing `<source>` fallbacks in modern `.webm` and `.mp4` formats with `preload="none"`.
+2. Image Optimization:
+   - Replaced uncompressed multi-megabyte `.png`/`.bmp` banners with modern next-gen `.webp` / compressed `.jpg` formats (`<picture>` element fallback).
+   - Added explicit `width` and `height` attributes to eliminate Cumulative Layout Shift (CLS).
+   - Applied `loading="lazy"` and `decoding="async"` on below-the-fold gallery images so offscreen images do not block initial page render.
+
+Conclusion-
+Through this practical, I learned how to develop and test a responsive college event webpage. I understood how to check browser compatibility, identify layout issues and test different screen sizes using Browser Developer Tools. I also learned how image optimization, lazy loading, CSS optimization and performance testing help improve webpage loading speed and overall performance.
