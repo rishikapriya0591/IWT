@@ -1,0 +1,18 @@
+Experiment No. 16
+
+Aim:
+Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo elements ::before and ::after to insert decorative or functional content without modifying HTML.
+
+Objective:
+Build an interactive webpage demonstrating CSS pseudo-classes (targeting element states and structural positions) and CSS pseudo-elements (::before, ::after, ::first-letter, ::selection) to inject decorative icons, badges, underlines, and functional labels purely through CSS without altering the HTML markup.
+
+Key CSS Pseudo-Classes & Pseudo-Elements Demonstrated:
+1. Interactive & Form Pseudo-Classes (Single Colon :):
+   - :hover & :active: Changes button background and scale when hovered over or clicked.
+   - :focus: Highlights form inputs when selected via mouse or keyboard Tab navigation.
+   - :nth-child(even) & :first-child / :last-child: Styles alternate list items and emphasizes the first/last entries automatically.
+2. Decorative & Functional Pseudo-Elements (Double Colon ::):
+   - ::before: Inserts a decorative star icon or status dot before headings and list items using the content property.
+
+Conclusion-
+Through this practical, I learned how to use CSS pseudo-classes and pseudo-elements to improve the appearance and interactivity of a webpage. I understood how pseudo-classes such as :hover, :focus, :first-child and :last-child apply styles to elements in different states. I also learned how ::before and ::after insert additional content without changing the HTML structure.
