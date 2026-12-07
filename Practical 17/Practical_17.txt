@@ -1,0 +1,14 @@
+Experiment No. 17 
+
+Aim: 
+Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+Objective: 
+Build an interactive showcase webpage that enhances user interface dynamics using CSS3 2D transforms (scale, translateY, rotate), smooth property transitions, and continuous/entry keyframe animations (@keyframes) applied to cards, images, buttons, badges, and loading indicators. 
+
+Key CSS Animation & Motion Concepts Demonstrated: 
+1. CSS Transforms (transform): - scale(1.08): Smoothly zooms in images inside a card frame when hovered (paired with overflow: hidden). - translateY(-8px): Lifts service/project cards upward on hover to create tactile depth. - rotate(6deg): Tilts decorative icons or badges slightly for playful visual feedback. 
+2. CSS Transitions (transition): - Controls the duration, timing function (ease, ease-in-out, cubic-bezier), and properties that animate smoothly between normal and :hover/:active states (e.g., transition: transform 0.35s ease, box-shadow 0.35s ease;). 
+3. CSS Keyframe Animations (@keyframes & animation): - @keyframes fadeSlideUp: Animates page headers and cards smoothly into view on initial page load. - @keyframes pulseGlow: Creates a subtle continuous pulsing ring around a featured "Live" status badge. - @keyframes spinLoader: Rotates a circular loading spinner continuously using infinite linear timing. 
+
+Conclusion- Through this practical, I learned how to apply CSS transforms, transitions and keyframe animations to different webpage elements. I understood how to rotate, scale and move elements using transforms, create smooth effects using transitions and apply continuous animations using @keyframes.
