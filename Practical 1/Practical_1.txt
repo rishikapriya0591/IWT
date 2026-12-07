@@ -1,0 +1,20 @@
+Aim: Explain Client–Server Architecture and observe HTTP Requests and 
+Responses using Browser Developer Tools 
+Program:  
+What is a Client? 
+A client refers to a computer, laptop, workstation, or mobile device that allows users to access different applications and services. It sends requests to a server and relies on the server for resources such as files, databases, printers, and applications. 
+ 
+What is a Server? 
+A Server is a computer or software program that provides services, resources, or data to other computers (called clients) over a network. 
+ 
+What is Client-Server Architecture? 
+ 
+■ Client: initiates a request (e.g., a browser) 
+■ Server: listens, processes, and responds 
+■ Servers: always-on, higher-capacity, serve many clients at once 
+■ Clients: only active when the user is using the app 
+■ A server "listens" on a known port and can handle many simultaneous connections 
+■ Everyday examples: a browser and a web server, an email app and a mail server, a mobile app and its cloud backend 
+Conclusion- 
+Through this experiment, I learned about Client–Server Architecture and understood how a client communicates with a server to request and receive information. I learned about HTTP requests and responses, including their role in transferring data between the client and server. I also gained practical knowledge of using Browser Developer Tools to inspect network activities, view request methods, response status codes and other important details. This experiment helped me understand how websites work and how communication takes place over the internet. 
+ 
