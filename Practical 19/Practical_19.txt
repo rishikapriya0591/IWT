@@ -1,0 +1,20 @@
+Experiment No. 19
+
+Aim:
+Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+Objective:
+Create a complete, mobile-responsive student portal webpage using Bootstrap 5 components—including a collapsible responsive Navbar, 12-column Grid layout, structured Cards, styled Forms, interactive Buttons, and Alerts—along with Bootstrap's JavaScript bundle for mobile menu toggling.
+
+Key Bootstrap 5 Components & Classes Used:
+1. Responsive Navbar (.navbar, .navbar-expand-lg, .navbar-toggler, .collapse.navbar-collapse):
+   - Displays a full horizontal navigation bar on large screens and automatically collapses into a hamburger toggle button on tablets and mobile devices.
+2. Responsive Grid System (.container, .row, .col-12, .col-md-4, .col-lg-8, .col-lg-4):
+   - Organizes summary stats into a 3-column card row and splits the main dashboard into an 8-column academic overview and a 4-column quick-action form sidebar on desktop screens.
+3. Bootstrap Cards (.card, .card-header, .card-body, .card-footer):
+   - Wraps student KPIs, enrolled courses, and helpdesk forms in clean, elevated containers with consistent headers and footers.
+4. Bootstrap Forms (.form-label, .form-control, .form-select, .form-check):
+   - Provides clean, responsive form inputs, dropdown menus, and checkboxes with built-in focus states.
+
+Conclusion-
+Through this practical, I learned how to build a student portal interface using Bootstrap components. I understood how to create responsive navigation bars, forms, buttons, cards and grid layouts. I also learned how Bootstrap utility classes help in designing an attractive and responsive webpage with less CSS code.
