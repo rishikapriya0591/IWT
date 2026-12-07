@@ -1,0 +1,18 @@
+Experiment No. 24
+
+Aim:
+Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+Objective:
+Design, build, validate, optimize, and deploy a complete end-to-end responsive mini-project ("Campus Innovation & Tech Summit 2026") that integrates semantic HTML5, custom CSS3 (variables, pseudo-elements, transforms, transitions, keyframe animations), Bootstrap 5 (Grid, Navbar, Cards, Forms, Utility Classes), WCAG accessibility, W3C code validation, asset optimization, and live static hosting on GitHub Pages.
+
+End-to-End Mini-Project Architecture & Workflow:
+1. Semantic HTML5 & Accessibility (WCAG 2.1 AA):
+   - Uses semantic landmarks (<header>, <nav>, <main>, <section>, <article>, <footer>), a keyboard-accessible "Skip to main content" link, ARIA labels, descriptive image alt text, and accessible form labels.
+2. Bootstrap 5 Responsive Framework:
+   - Combines a collapsible mobile-friendly Navbar (.navbar-expand-lg), 12-column responsive Grid (.row, .col-12, .col-md-6, .col-lg-4), styled Cards, Badges, Alerts, and Forms with Bootstrap utility classes.
+3. Custom CSS3 Styling & Motion (style.css):
+   - Enhances Bootstrap with CSS custom properties (:root variables), ::before / ::after decorative pseudo-elements, smooth :hover transitions, 2D card lift transforms (translateY), and an entry @keyframes fade-in animation.
+
+Conclusion-
+Thus, a complete responsive college website was developed using HTML5, CSS3 and Bootstrap. Different Bootstrap components were integrated to create an attractive and user-friendly layout. The website was tested across different screen sizes, and optimization techniques were applied to improve its performance. Finally, the website can be uploaded to GitHub and deployed using GitHub Pages.
