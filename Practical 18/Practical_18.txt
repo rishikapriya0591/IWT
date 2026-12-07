@@ -1,0 +1,20 @@
+Experiment No. 18
+
+Aim:
+Develop a Web Page Layout using Bootstrap Grid System and Utility Classes.
+
+Objective:
+Build a responsive webpage layout using the Bootstrap 5 12-column Grid System (containers, rows, responsive column breakpoints) combined with built-in Bootstrap utility classes for spacing, colors, typography, flexbox alignment, borders, and shadows—without writing custom CSS rules.
+
+Key Bootstrap 5 Grid & Utility Classes Demonstrated:
+1. 12-Column Responsive Grid System:
+   - .container & .container-fluid: Centers and constrains content width across viewports.
+   - .row & .g-4: Creates horizontal flex rows with uniform column/row gutters.
+   - Responsive Column Breakpoints (.col-12, .col-md-6, .col-lg-4, .col-lg-8): Stacks sections full-width on mobile phones (12 columns), splits into 2 columns on tablets (md), and arranges into 3 columns or an 8+4 main/sidebar split on desktops (lg).
+2. Spacing Utilities:
+   - Margin & Padding: m-*, mt-*, mb-*, my-*, p-*, py-*, px-* (e.g., py-5 for vertical section padding, mb-4 for bottom margin).
+3. Color & Background Utilities:
+   - .bg-primary, .bg-dark, .bg-light, .bg-white, .bg-success-subtle, .text-white, .text-muted, .text-primary.
+
+Conclusion-
+Through this practical, I learned how to create a responsive webpage using the Bootstrap Grid System and Utility Classes. I understood the use of containers, rows and columns to arrange content and utility classes to apply spacing, colours, alignment, shadows and other styling properties.
