@@ -1,0 +1,19 @@
+Experiment No. 3 
+ 
+Aim:
+Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+
+Objective:
+Create a structured academic department webpage using semantic HTML5 tags instead of generic <div> tags so browsers, search engines, and screen readers clearly understand the role of each page section.
+
+Key Semantic Elements Used:
+1. <header>: Contains the department title, university name, and introductory banner at the top of the page.
+2. <nav>: Holds the primary navigation links (e.g., About, Courses, Faculty, Contact) for moving across sections.
+3. <main>: Wraps the dominant central content unique to the webpage.
+4. <section>: Groups thematically related content together, such as Department Overview, Programs Offered, or Announcements.
+5. <article>: Represents self-contained, independent content like a specific news update, research highlight, or event notice.
+6. <aside>: Displays tangential or supporting information alongside the main content, such as upcoming seminar dates, quick links, or office hours.
+7. <footer>: Contains closing details at the bottom, including copyright information, department address, and contact email.
+
+Conclusion- 
+Through this experiment, I learned how to create a well-structured and informative department webpage using HTML5 semantic elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>. I understood the importance and use of each semantic element in organizing webpage content. I also learned how to create navigation links, divide information into different sections, display course details, use ordered and unordered lists, and create tables to present information.This experiment improved my understanding of HTML5 and helped me learn how to design a properly organized and userfriendly webpage for a college department. 
