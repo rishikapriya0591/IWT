@@ -1,0 +1,27 @@
+Experiment No. 5
+
+Aim:
+Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+Objective:
+Build a multimedia college event webpage using native HTML5 tags (<figure>, <img>, <figcaption>, <audio>, <video>, and <source>) to embed visual posters, event announcements/theme audio, and promo videos directly in the browser without external plugins.
+
+Key Multimedia Elements & Attributes Used:
+1. Images (<img>, <figure>, <figcaption>):
+   - src: Specifies the path/URL of the event banner or poster image.
+   - alt: Provides alternative descriptive text for accessibility and broken image fallback.
+   - width / height: Sets display dimensions to prevent layout shifts.
+   - <figure> & <figcaption>: Semantically pairs the image with a visible caption.
+2. Audio (<audio>, <source>):
+   - controls: Displays built-in browser playback buttons (play, pause, volume, timeline).
+   - loop / muted / preload: Optional attributes controlling playback behavior.
+   - <source src="..." type="audio/mpeg">: Specifies the audio file and MIME type (MP3, OGG) for cross-browser compatibility.
+3. Video (<video>, <source>):
+   - controls: Enables native video playback controls and fullscreen toggle.
+   - poster: Displays a preview thumbnail image before the user clicks play.
+   - width / height: Controls the video player dimensions.
+   - <source src=".."type="video/mp4">:Defines the video file and MIME type(MP4, WebM)along with fallback text for unsupported browsers.
+
+Conclusion- 
+Through this practical, I learned how to create a college event webpage using HTML5 multimedia elements. I learned to insert images using the <img> tag and its src, alt, width, and height attributes. I also learned to add audio and video using the <audio>, <video>, and <source> tags. The controls attribute allows users to play, pause, and control media. Overall, this practical improved my understanding of adding and displaying multimedia content on a webpage using HTML5. 
+  
