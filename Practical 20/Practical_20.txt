@@ -1,0 +1,23 @@
+Experiment No. 20
+
+Aim:
+A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+
+Objective:
+Inspect a broken college webpage using Browser Developer Tools (Elements, Styles, and Console panels), identify and fix HTML5 structural syntax errors, broken anchor links, and invalid/misaligned CSS3 rules, and verify the corrected source code using W3C HTML and CSS Validators.
+
+Errors Identified & Fixed (Debugging Log):
+1. HTML5 Syntax & Structural Errors:
+   - Missing <!DOCTYPE html> declaration and lang="en" attribute on <html>.
+   - Unclosed <h1> and <li> tags causing broken DOM hierarchy in the Elements panel.
+   - Missing alt attribute on <img> and duplicate id attributes on multiple sections.
+2. Broken Navigation & Anchor Links:
+   - Navigation link <a href="#course"> pointed to a misspelled ID (section had id="courses"), and an external link had a missing href attribute.
+   - Fixed by matching href="#courses" to id="courses" and providing a valid URL with rel="noopener noreferrer".
+3. CSS3 Syntax & Alignment Errors:
+   - Misspelled CSS property name ("backgound-color" instead of "background-color") flagged with a warning icon in DevTools Styles panel.
+   - Missing semicolon (;) after "display: flex" causing the next rule ("justify-content: space-between") to be ignored by the browser.
+   - Incorrect alignment caused by missing "box-sizing: border-box" and mismatched widths on department cards.
+
+Conclusion-
+Through this practical, I learned how to identify and correct HTML and CSS errors using Browser Developer Tools. I understood how to inspect webpage elements, modify CSS properties, correct navigation links and check browser errors. I also learned how to validate HTML and CSS code using W3C validation tools to ensure that the webpage works correctly.
