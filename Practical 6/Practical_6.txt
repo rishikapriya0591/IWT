@@ -1,0 +1,19 @@
+Experiment No. 6 
+ 
+Aim: 
+A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+Objective:
+Build an interactive, accessible HTML5 student registration form using semantic form containers (<form>, <fieldset>, <legend>, <label>) and standard input controls to collect user details, credentials, preferences, and feedback.
+
+Key Form Elements & Attributes Used:
+1. Form Container (<form action="..." method="post">): Wraps all input elements and defines how and where form data is submitted.
+2. Grouping & Labels (<fieldset>, <legend>, <label for="...">): Organizes related fields into logical sections and links text labels directly to inputs for accessibility.
+3. Text & Password Fields (<input type="text">, <input type="email">, <input type="password">):
+   - type="text" & type="email": Single-line fields for student name, roll number, and email with placeholder and required attributes.
+   - type="password": Masks entered characters for account security.
+4. Radio Buttons (<input type="radio" name="gender">): Allows selecting exactly one option from a mutually exclusive group (e.g., Gender or Year of Study) by sharing the same name attribute.
+5. Checkboxes (<input type="checkbox">): Allows selecting multiple independent options (e.g., Technical Clubs or Subjects of Interest).
+ 
+Conclusion- 
+Through this practical, I learned how to create a student registration form using HTML5. I learned to use the <form> and <input> elements to create text fields, password fields, email fields, radio buttons, and checkboxes. I also learned to create dropdown lists using <select> and <option>, and larger text areas using <textarea>. Additionally, I understood the use of <label>, submit, and reset buttons. Overall, this practical improved my understanding of collecting student information through HTML forms. 
